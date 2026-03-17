@@ -1,0 +1,17 @@
+{
+  "name": "kon-fu",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kon-Fu app — Ports-and-Adapters (Vortragsbereitstellung)",
+  "scripts": {
+    "build": "vite build ",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0",
+    "vitest": "^4.1.0"
+  }
+}

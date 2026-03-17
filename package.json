@@ -1,0 +1,5 @@
+{
+  "name": "arch-ck",
+  "private": true,
+  "description": "Minimal pnpm monorepo: Kon-Fu (P&A) + Referenten-View (FSD)"
+}
