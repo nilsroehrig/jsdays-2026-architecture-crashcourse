@@ -1,0 +1,1 @@
+export { default as UpdateVortragPage } from "./ui/UpdateVortragPage.svelte";

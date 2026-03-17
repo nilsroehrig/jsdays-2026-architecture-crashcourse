@@ -1,0 +1,1 @@
+export { default as VortragForm } from "./ui/VortragForm.svelte";

@@ -1,0 +1,1 @@
+export { default as CreateVortragPage } from "./ui/CreateVortragPage.svelte";
